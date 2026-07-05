@@ -1,0 +1,3 @@
+[submodule "libphptok"]
+	path = libphptok
+	url = https://github.com/phpcpd-next/libphptok.git
