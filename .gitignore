@@ -1,0 +1,13 @@
+# generated build output (regenerate with `make`)
+/build/
+/libphptok/build/
+
+# python bytecode from the generator scripts
+__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+*~
+*.orig
+*.bak
